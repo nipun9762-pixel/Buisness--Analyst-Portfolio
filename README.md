@@ -15,6 +15,31 @@ I enjoy understanding business problems, gathering requirements, analyzing workf
 My goal is to build a career as a Business Analyst, gain international industry experience, and eventually grow into a Product Management or Business Consulting role.
 
 ---
+## My Business Analysis Framework
+
+I follow a structured, end-to-end Business Analysis framework to understand business needs, analyze existing processes, define solutions, and ensure that requirements are clearly communicated and validated.
+
+My approach consists of the following key stages:
+
+1. **Business Problem Identification** – Understand the business context, identify the core problem, and define the objectives and expected outcomes.
+
+2. **Stakeholder Mapping** – Identify key stakeholders, understand their roles, interests, responsibilities, and expectations.
+
+3. **As-Is Process Analysis** – Examine and document existing business processes to understand current workflows, challenges, bottlenecks, and gaps.
+
+4. **To-Be Process Design** – Define improved future-state processes that address identified gaps and align with business objectives.
+
+5. **Business Requirements Documentation (BRD)** – Document business needs, objectives, scope, and high-level requirements.
+
+6. **Functional Requirements Documentation (FRD)** – Translate business needs into detailed functional requirements, system behaviours, and business rules.
+
+7. **User Stories & Jira Management** – Break requirements into actionable user stories, define acceptance criteria, and organize development tasks using Jira.
+
+8. **Wireframing & Prototyping** – Create wireframes to communicate proposed user interfaces, workflows, and system interactions.
+
+9. **Testing & Validation** – Prepare test scenarios and test cases to validate that the developed solution meets the defined requirements and business expectations.
+
+My objective is to   bridge the gap between business needs and technical solutions through clear communication, structured documentation, process analysis, and continuous validation.
 
 ## 🎯 Career Objective
 
