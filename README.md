@@ -126,7 +126,6 @@ A web-based bidding platform designed to manage online auction activities, user 
 - Database Design
 - Test Cases
 
-**Project Documentation:** [View Project Folder](./01-bidding-system/)
 
 ---
 
@@ -156,7 +155,6 @@ A proposed system to improve student registration, class management, attendance 
 - Acceptance Criteria
 - Figma Wireframes
 
-**Project Documentation:** [View Project Folder](./02-education-management/)
 
 ---
 
@@ -180,7 +178,6 @@ An analytical project focused on identifying sales trends, understanding custome
 - Business Insights
 - Recommendations
 
-**Project Documentation:** [View Project Folder](./03-ecommerce-analysis/)
 
 ---
 
